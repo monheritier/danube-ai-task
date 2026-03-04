@@ -1,0 +1,6326 @@
+[
+  {
+    "code1": "w_tele",
+    "code2": "w_tele",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_sale",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_impo",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_whkus",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_pers",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_info",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_medas",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_doc",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_sani",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_wood",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_payr",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_cc",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_mare",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_mate",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_adve",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_asset",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_safety",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_web",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_retai",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_room",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_frei",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_mash",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_sain",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_itqm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_faben",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_sysa",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_modes",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_metal",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_con",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_illumi",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_arch",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_trans",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_propur",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_film",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_scm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_beaut",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_autom",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_clean",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_org",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_ther",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_heet",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_tred",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_nwa",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_phot",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_envir",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_offi",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_nurse",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_ar",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_edito",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_tax",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_purch",
+    "code2": "w_purch",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_veter",
+    "code2": "w_veter",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_natur",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_keyacc",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_bestatt",
+    "code2": "w_bestatt",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_insum",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_elec",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_defe",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_hrdev",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_medic",
+    "code2": "w_medic",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_agri",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_synth",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_auto",
+    "code2": "w_auto",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_dent",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_math",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_phar",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_presa",
+    "code2": "w_presa",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_bio",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_admin",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_chem",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_archi",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_rece",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_pera",
+    "code2": "w_pera",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_muse",
+    "code2": "w_muse",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_upstream",
+    "code2": "w_upstream",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_ebus",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_recru",
+    "code2": "w_recru",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_top",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_notar",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_itman",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_tour",
+    "code2": "w_tour",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_expo",
+    "code2": "w_expo",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_techpur",
+    "code2": "w_techpur",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_home",
+    "code2": "w_home",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_event",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_cad",
+    "code2": "w_cad",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_cont",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sama",
+    "code2": "w_sama",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_seng",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_educ",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_house",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_itpm",
+    "code2": "w_itpm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_safo",
+    "code2": "w_safo",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_maint",
+    "code2": "w_maint",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_whuni",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_space",
+    "code2": "w_space",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_comm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_civil",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_prod",
+    "code2": "w_prod",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_hote",
+    "code2": "w_hote",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_inves",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_busi",
+    "code2": "w_busi",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_hand",
+    "code2": "w_hand",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_monta",
+    "code2": "w_monta",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_hospital",
+    "code2": "w_hospital",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_jour",
+    "code2": "w_jour",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_munic",
+    "code2": "w_munic",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_faci",
+    "code2": "w_faci",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_desig",
+    "code2": "w_desig",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_rev",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_dba",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_book",
+    "code2": "w_book",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_rese",
+    "code2": "w_rese",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_street",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_craft",
+    "code2": "w_craft",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_statics",
+    "code2": "w_statics",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_siteman",
+    "code2": "w_siteman",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_judi",
+    "code2": "w_judi",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_pr",
+    "code2": "w_pr",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_hist",
+    "code2": "w_hist",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_soci",
+    "code2": "w_soci",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_medte",
+    "code2": "w_medte",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_stone",
+    "code2": "w_stone",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_ana",
+    "code2": "w_ana",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_secu",
+    "code2": "w_secu",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_klifo",
+    "code2": "w_klifo",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_bank",
+    "code2": "w_bank",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sete",
+    "code2": "w_sete",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_food",
+    "code2": "w_food",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_advoc",
+    "code2": "w_advoc",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_dbde",
+    "code2": "w_dbde",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_audit",
+    "code2": "w_audit",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_dwh",
+    "code2": "w_dwh",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_deli",
+    "code2": "w_deli",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_whkig",
+    "code2": "w_whkig",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_proce",
+    "code2": "w_proce",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_energ",
+    "code2": "w_energ",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_insu",
+    "code2": "w_insu",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_nwde",
+    "code2": "w_nwde",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_whole",
+    "code2": "w_whole",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_pm",
+    "code2": "w_pm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_hw",
+    "code2": "w_hw",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_train",
+    "code2": "w_train",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_secr",
+    "code2": "w_secr",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_ass",
+    "code2": "w_ass",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_syen",
+    "code2": "w_syen",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_ware",
+    "code2": "w_ware",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_fabr",
+    "code2": "w_fabr",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_swe",
+    "code2": "w_swe",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_stage",
+    "code2": "w_stage",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_riskm",
+    "code2": "w_riskm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_scie",
+    "code2": "w_scie",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sadm",
+    "code2": "w_sadm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_phys",
+    "code2": "w_phys",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_onlma",
+    "code2": "w_onlma",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_cust",
+    "code2": "w_cust",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_aana",
+    "code2": "w_aana",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_publ",
+    "code2": "w_publ",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_aadm",
+    "code2": "w_aadm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_tool",
+    "code2": "w_tool",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_immo",
+    "code2": "w_immo",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_const",
+    "code2": "w_const",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_qm",
+    "code2": "w_qm",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_graph",
+    "code2": "w_graph",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_waste",
+    "code2": "w_waste",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_music",
+    "code2": "w_music",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_plant",
+    "code2": "w_plant",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sport",
+    "code2": "w_sport",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_emb",
+    "code2": "w_emb",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_bibl",
+    "code2": "w_bibl",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_busan",
+    "code2": "w_busan",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_relig",
+    "code2": "w_relig",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_sectr",
+    "code2": "w_sectr",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_mark",
+    "code2": "w_mark",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_anim",
+    "code2": "w_anim",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_lab",
+    "code2": "w_lab",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_optic",
+    "code2": "w_optic",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_textil",
+    "code2": "w_textil",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_acco",
+    "code2": "w_acco",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_itcon",
+    "code2": "w_itcon",
+    "value": 10,
+    "score": 1.0
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_nwa",
+    "value": 7,
+    "score": 0.608293
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_elec",
+    "value": 1,
+    "score": 0.194846
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_space",
+    "value": 2,
+    "score": 0.307187
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_desig",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_sete",
+    "value": 1,
+    "score": 0.227743
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_energ",
+    "value": 2,
+    "score": 0.275632
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_nwde",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_hw",
+    "value": 10,
+    "score": 0.800524
+  },
+  {
+    "code1": "w_tele",
+    "code2": "w_qm",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_retai",
+    "value": 7,
+    "score": 0.599232
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_sain",
+    "value": 9,
+    "score": 0.699758
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_keyacc",
+    "value": 10,
+    "score": 0.802334
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_presa",
+    "value": 9,
+    "score": 0.688461
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_rece",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_home",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_sama",
+    "value": 8,
+    "score": 0.666794
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_safo",
+    "value": 8,
+    "score": 0.645079
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_whole",
+    "value": 6,
+    "score": 0.574765
+  },
+  {
+    "code1": "w_sale",
+    "code2": "w_cust",
+    "value": 3,
+    "score": 0.45
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_frei",
+    "value": 9,
+    "score": 0.687317
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_propur",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_scm",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_purch",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_presa",
+    "value": 5,
+    "score": 0.564079
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_expo",
+    "value": 10,
+    "score": 0.82831
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_techpur",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_safo",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_whole",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_impo",
+    "code2": "w_ware",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_pers",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_cc",
+    "value": 5,
+    "score": 0.5508
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_sain",
+    "value": 5,
+    "score": 0.550614
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_hrdev",
+    "value": 8,
+    "score": 0.631594
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_recru",
+    "value": 5,
+    "score": 0.55216
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_educ",
+    "value": 8,
+    "score": 0.627719
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_whuni",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_whkig",
+    "value": 7,
+    "score": 0.602247
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_train",
+    "value": 7,
+    "score": 0.600774
+  },
+  {
+    "code1": "w_whkus",
+    "code2": "w_cust",
+    "value": 7,
+    "score": 0.607094
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_org",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_offi",
+    "value": 2,
+    "score": 0.301042
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_hrdev",
+    "value": 9,
+    "score": 0.712733
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_admin",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_pera",
+    "value": 10,
+    "score": 0.748255
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_recru",
+    "value": 10,
+    "score": 0.82152
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_busi",
+    "value": 2,
+    "score": 0.300906
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_munic",
+    "value": 2,
+    "score": 0.317018
+  },
+  {
+    "code1": "w_pers",
+    "code2": "w_train",
+    "value": 5,
+    "score": 0.552546
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_sysa",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_ar",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_ebus",
+    "value": 2,
+    "score": 0.300804
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_seng",
+    "value": 4,
+    "score": 0.548989
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_dba",
+    "value": 3,
+    "score": 0.458115
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_dbde",
+    "value": 3,
+    "score": 0.450232
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_dwh",
+    "value": 3,
+    "score": 0.451351
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_syen",
+    "value": 5,
+    "score": 0.557165
+  },
+  {
+    "code1": "w_info",
+    "code2": "w_itcon",
+    "value": 2,
+    "score": 0.301699
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_doc",
+    "value": 3,
+    "score": 0.350376
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_sani",
+    "value": 7,
+    "score": 0.600404
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_ther",
+    "value": 7,
+    "score": 0.606104
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_nurse",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_veter",
+    "value": 4,
+    "score": 0.519917
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_medic",
+    "value": 3,
+    "score": 0.388153
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_dent",
+    "value": 2,
+    "score": 0.300483
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_phar",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_hospital",
+    "value": 6,
+    "score": 0.575398
+  },
+  {
+    "code1": "w_medas",
+    "code2": "w_medte",
+    "value": 3,
+    "score": 0.349372
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_sani",
+    "value": 3,
+    "score": 0.400447
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_veter",
+    "value": 2,
+    "score": 0.322048
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_medic",
+    "value": 6,
+    "score": 0.589561
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_agri",
+    "value": 1,
+    "score": 0.132126
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_dent",
+    "value": 7,
+    "score": 0.600534
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_phar",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_rese",
+    "value": 3,
+    "score": 0.500455
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_medte",
+    "value": 8,
+    "score": 0.65603
+  },
+  {
+    "code1": "w_doc",
+    "code2": "w_klifo",
+    "value": 6,
+    "score": 0.58022
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_ther",
+    "value": 8,
+    "score": 0.658299
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_nurse",
+    "value": 6,
+    "score": 0.574533
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_veter",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_medic",
+    "value": 3,
+    "score": 0.42
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_hospital",
+    "value": 7,
+    "score": 0.620133
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_soci",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_sport",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_sani",
+    "code2": "w_relig",
+    "value": 3,
+    "score": 0.500651
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_mate",
+    "value": 6,
+    "score": 0.575975
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_metal",
+    "value": 9,
+    "score": 0.69747
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_synth",
+    "value": 4,
+    "score": 0.54378
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_monta",
+    "value": 5,
+    "score": 0.551191
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_craft",
+    "value": 9,
+    "score": 0.72608
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_stone",
+    "value": 6,
+    "score": 0.594381
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_food",
+    "value": 5,
+    "score": 0.564265
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_fabr",
+    "value": 4,
+    "score": 0.550251
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_const",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_wood",
+    "code2": "w_textil",
+    "value": 3,
+    "score": 0.450892
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_tax",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_cont",
+    "value": 3,
+    "score": 0.420386
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_inves",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_rev",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_book",
+    "value": 10,
+    "score": 0.803782
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_bank",
+    "value": 3,
+    "score": 0.375328
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_audit",
+    "value": 8,
+    "score": 0.650215
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_insu",
+    "value": 3,
+    "score": 0.375846
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_sectr",
+    "value": 2,
+    "score": 0.301043
+  },
+  {
+    "code1": "w_payr",
+    "code2": "w_acco",
+    "value": 9,
+    "score": 0.700928
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_sain",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_nwa",
+    "value": 4,
+    "score": 0.501555
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_presa",
+    "value": 9,
+    "score": 0.69139
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_itman",
+    "value": 4,
+    "score": 0.501935
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_maint",
+    "value": 7,
+    "score": 0.599167
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_hw",
+    "value": 4,
+    "score": 0.505376
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_sadm",
+    "value": 3,
+    "score": 0.500659
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_cust",
+    "value": 8,
+    "score": 0.65038
+  },
+  {
+    "code1": "w_cc",
+    "code2": "w_aadm",
+    "value": 7,
+    "score": 0.600956
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_adve",
+    "value": 8,
+    "score": 0.650287
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_keyacc",
+    "value": 1,
+    "score": 0.126423
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_rece",
+    "value": 1,
+    "score": 0.125691
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_event",
+    "value": 5,
+    "score": 0.561787
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_comm",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_prod",
+    "value": 5,
+    "score": 0.561269
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_pr",
+    "value": 7,
+    "score": 0.600617
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_onlma",
+    "value": 7,
+    "score": 0.622149
+  },
+  {
+    "code1": "w_mare",
+    "code2": "w_mark",
+    "value": 6,
+    "score": 0.59175
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_arch",
+    "value": 5,
+    "score": 0.560946
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_heet",
+    "value": 6,
+    "score": 0.577972
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_archi",
+    "value": 8,
+    "score": 0.632584
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_civil",
+    "value": 8,
+    "score": 0.654292
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_street",
+    "value": 8,
+    "score": 0.636585
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_craft",
+    "value": 8,
+    "score": 0.637616
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_statics",
+    "value": 9,
+    "score": 0.698006
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_siteman",
+    "value": 7,
+    "score": 0.604522
+  },
+  {
+    "code1": "w_mate",
+    "code2": "w_stone",
+    "value": 7,
+    "score": 0.602021
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_event",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_sama",
+    "value": 1,
+    "score": 0.130187
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_comm",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_prod",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_pr",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_onlma",
+    "value": 8,
+    "score": 0.651674
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_publ",
+    "value": 2,
+    "score": 0.301894
+  },
+  {
+    "code1": "w_adve",
+    "code2": "w_mark",
+    "value": 6,
+    "score": 0.577156
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_insum",
+    "value": 6,
+    "score": 0.575919
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_top",
+    "value": 1,
+    "score": 0.147972
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_inves",
+    "value": 9,
+    "score": 0.724961
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_rev",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_book",
+    "value": 2,
+    "score": 0.303463
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_bank",
+    "value": 9,
+    "score": 0.70019
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_insu",
+    "value": 6,
+    "score": 0.575836
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_riskm",
+    "value": 8,
+    "score": 0.625512
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_busan",
+    "value": 1,
+    "score": 0.127964
+  },
+  {
+    "code1": "w_asset",
+    "code2": "w_sectr",
+    "value": 10,
+    "score": 0.800137
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_itqm",
+    "value": 4,
+    "score": 0.50149
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_faben",
+    "value": 3,
+    "score": 0.359242
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_beaut",
+    "value": 2,
+    "score": 0.305622
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_nwa",
+    "value": 3,
+    "score": 0.418499
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_envir",
+    "value": 3,
+    "score": 0.500437
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_defe",
+    "value": 7,
+    "score": 0.601158
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_upstream",
+    "value": 3,
+    "score": 0.383453
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_secu",
+    "value": 6,
+    "score": 0.597264
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_proce",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_safety",
+    "code2": "w_qm",
+    "value": 7,
+    "score": 0.600752
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_room",
+    "value": 5,
+    "score": 0.562486
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_modes",
+    "value": 8,
+    "score": 0.638027
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_illumi",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_film",
+    "value": 3,
+    "score": 0.4
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_ebus",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_cad",
+    "value": 6,
+    "score": 0.583742
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_prod",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_desig",
+    "value": 7,
+    "score": 0.619159
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_onlma",
+    "value": 7,
+    "score": 0.601475
+  },
+  {
+    "code1": "w_web",
+    "code2": "w_graph",
+    "value": 9,
+    "score": 0.697961
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_sain",
+    "value": 9,
+    "score": 0.722965
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_keyacc",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_presa",
+    "value": 9,
+    "score": 0.704494
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_rece",
+    "value": 5,
+    "score": 0.560962
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_home",
+    "value": 4,
+    "score": 0.500729
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_sama",
+    "value": 6,
+    "score": 0.590063
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_safo",
+    "value": 8,
+    "score": 0.670777
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_whole",
+    "value": 6,
+    "score": 0.597662
+  },
+  {
+    "code1": "w_retai",
+    "code2": "w_cust",
+    "value": 9,
+    "score": 0.701352
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_illumi",
+    "value": 5,
+    "score": 0.560991
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_archi",
+    "value": 7,
+    "score": 0.600167
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_cad",
+    "value": 6,
+    "score": 0.590488
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_house",
+    "value": 7,
+    "score": 0.608916
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_faci",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_desig",
+    "value": 7,
+    "score": 0.610154
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_immo",
+    "value": 7,
+    "score": 0.603325
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_const",
+    "value": 7,
+    "score": 0.6125
+  },
+  {
+    "code1": "w_room",
+    "code2": "w_graph",
+    "value": 6,
+    "score": 0.595803
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_propur",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_scm",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_purch",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_expo",
+    "value": 9,
+    "score": 0.687275
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_techpur",
+    "value": 7,
+    "score": 0.620523
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_deli",
+    "value": 8,
+    "score": 0.660817
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_whole",
+    "value": 7,
+    "score": 0.620738
+  },
+  {
+    "code1": "w_frei",
+    "code2": "w_ware",
+    "value": 9,
+    "score": 0.725443
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_faben",
+    "value": 6,
+    "score": 0.585341
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_metal",
+    "value": 4,
+    "score": 0.543947
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_autom",
+    "value": 8,
+    "score": 0.66079
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_elec",
+    "value": 3,
+    "score": 0.411993
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_auto",
+    "value": 7,
+    "score": 0.6023
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_cad",
+    "value": 6,
+    "score": 0.586544
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_monta",
+    "value": 7,
+    "score": 0.600968
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_syen",
+    "value": 4,
+    "score": 0.545141
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_tool",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_mash",
+    "code2": "w_plant",
+    "value": 7,
+    "score": 0.603911
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_keyacc",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_presa",
+    "value": 10,
+    "score": 0.803859
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_sama",
+    "value": 6,
+    "score": 0.594113
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_safo",
+    "value": 9,
+    "score": 0.689281
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_whole",
+    "value": 5,
+    "score": 0.564056
+  },
+  {
+    "code1": "w_sain",
+    "code2": "w_cust",
+    "value": 10,
+    "score": 0.826419
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_sysa",
+    "value": 3,
+    "score": 0.352783
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_envir",
+    "value": 4,
+    "score": 0.502869
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_ar",
+    "value": 3,
+    "score": 0.468361
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_itman",
+    "value": 6,
+    "score": 0.581242
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_itpm",
+    "value": 9,
+    "score": 0.696805
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_pm",
+    "value": 6,
+    "score": 0.572958
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_swe",
+    "value": 3,
+    "score": 0.453769
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_qm",
+    "value": 9,
+    "score": 0.683922
+  },
+  {
+    "code1": "w_itqm",
+    "code2": "w_itcon",
+    "value": 4,
+    "score": 0.530154
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_synth",
+    "value": 5,
+    "score": 0.552709
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_upstream",
+    "value": 8,
+    "score": 0.66549
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_cad",
+    "value": 4,
+    "score": 0.541067
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_space",
+    "value": 6,
+    "score": 0.59412
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_syen",
+    "value": 4,
+    "score": 0.516477
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_scie",
+    "value": 4,
+    "score": 0.530433
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_qm",
+    "value": 3,
+    "score": 0.35
+  },
+  {
+    "code1": "w_faben",
+    "code2": "w_plant",
+    "value": 5,
+    "score": 0.571973
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_ar",
+    "value": 5,
+    "score": 0.572685
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_ebus",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_seng",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_dbde",
+    "value": 3,
+    "score": 0.37581
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_dwh",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_syen",
+    "value": 8,
+    "score": 0.66359
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_sadm",
+    "value": 3,
+    "score": 0.411664
+  },
+  {
+    "code1": "w_sysa",
+    "code2": "w_aana",
+    "value": 4,
+    "score": 0.512092
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_illumi",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_beaut",
+    "value": 3,
+    "score": 0.50028
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_tred",
+    "value": 2,
+    "score": 0.300751
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_phot",
+    "value": 3,
+    "score": 0.4
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_muse",
+    "value": 2,
+    "score": 0.30075
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_cad",
+    "value": 8,
+    "score": 0.670142
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_desig",
+    "value": 9,
+    "score": 0.736978
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_graph",
+    "value": 9,
+    "score": 0.694188
+  },
+  {
+    "code1": "w_modes",
+    "code2": "w_textil",
+    "value": 3,
+    "score": 0.500307
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_autom",
+    "value": 6,
+    "score": 0.587159
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_synth",
+    "value": 4,
+    "score": 0.543631
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_auto",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_monta",
+    "value": 7,
+    "score": 0.620998
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_food",
+    "value": 5,
+    "score": 0.560221
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_fabr",
+    "value": 7,
+    "score": 0.62021
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_tool",
+    "value": 8,
+    "score": 0.623673
+  },
+  {
+    "code1": "w_metal",
+    "code2": "w_textil",
+    "value": 3,
+    "score": 0.450747
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_org",
+    "value": 5,
+    "score": 0.561315
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_insum",
+    "value": 1,
+    "score": 0.12657
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_top",
+    "value": 8,
+    "score": 0.628855
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_hospital",
+    "value": 4,
+    "score": 0.537816
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_ana",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_advoc",
+    "value": 1,
+    "score": 0.1625
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_proce",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_pm",
+    "value": 7,
+    "score": 0.6125
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_busan",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_con",
+    "code2": "w_sectr",
+    "value": 1,
+    "score": 0.126296
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_film",
+    "value": 2,
+    "score": 0.300173
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_phot",
+    "value": 3,
+    "score": 0.45
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_cad",
+    "value": 6,
+    "score": 0.575668
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_hand",
+    "value": 2,
+    "score": 0.300818
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_desig",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_graph",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_illumi",
+    "code2": "w_music",
+    "value": 2,
+    "score": 0.300144
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_offi",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_admin",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_archi",
+    "value": 5,
+    "score": 0.566212
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_civil",
+    "value": 5,
+    "score": 0.553698
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_busi",
+    "value": 5,
+    "score": 0.551836
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_statics",
+    "value": 5,
+    "score": 0.55105
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_siteman",
+    "value": 4,
+    "score": 0.544191
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_secr",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_arch",
+    "code2": "w_ass",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_tred",
+    "value": 10,
+    "score": 0.803244
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_offi",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_edito",
+    "value": 9,
+    "score": 0.684108
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_admin",
+    "value": 4,
+    "score": 0.506978
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_busi",
+    "value": 4,
+    "score": 0.501081
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_jour",
+    "value": 9,
+    "score": 0.68
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_munic",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_hist",
+    "value": 4,
+    "score": 0.542857
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_publ",
+    "value": 9,
+    "score": 0.725215
+  },
+  {
+    "code1": "w_trans",
+    "code2": "w_bibl",
+    "value": 6,
+    "score": 0.576207
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_scm",
+    "value": 9,
+    "score": 0.680892
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_purch",
+    "value": 10,
+    "score": 0.88718
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_expo",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_techpur",
+    "value": 10,
+    "score": 0.821552
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_deli",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_propur",
+    "code2": "w_ware",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_phot",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_muse",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_hand",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_jour",
+    "value": 3,
+    "score": 0.36
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_desig",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_stage",
+    "value": 8,
+    "score": 0.652418
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_graph",
+    "value": 3,
+    "score": 0.36
+  },
+  {
+    "code1": "w_film",
+    "code2": "w_music",
+    "value": 8,
+    "score": 0.650358
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_purch",
+    "value": 9,
+    "score": 0.681304
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_expo",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_techpur",
+    "value": 9,
+    "score": 0.68581
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_deli",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_proce",
+    "value": 6,
+    "score": 0.589358
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_whole",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_scm",
+    "code2": "w_ware",
+    "value": 7,
+    "score": 0.600569
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_defe",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_auto",
+    "value": 2,
+    "score": 0.30133
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_tour",
+    "value": 7,
+    "score": 0.601252
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_hote",
+    "value": 7,
+    "score": 0.620147
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_secu",
+    "value": 2,
+    "score": 0.303623
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_food",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_tool",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_beaut",
+    "code2": "w_textil",
+    "value": 3,
+    "score": 0.500667
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_elec",
+    "value": 2,
+    "score": 0.340112
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_auto",
+    "value": 9,
+    "score": 0.68
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_monta",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_sete",
+    "value": 3,
+    "score": 0.357538
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_energ",
+    "value": 2,
+    "score": 0.303261
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_tool",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_plant",
+    "value": 3,
+    "score": 0.36
+  },
+  {
+    "code1": "w_autom",
+    "code2": "w_textil",
+    "value": 3,
+    "score": 0.35
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_heet",
+    "value": 6,
+    "score": 0.587183
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_home",
+    "value": 5,
+    "score": 0.550304
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_house",
+    "value": 9,
+    "score": 0.681303
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_maint",
+    "value": 4,
+    "score": 0.544238
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_faci",
+    "value": 9,
+    "score": 0.74
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_secu",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_fabr",
+    "value": 1,
+    "score": 0.132779
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_immo",
+    "value": 9,
+    "score": 0.680743
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_qm",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_clean",
+    "code2": "w_waste",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_hrdev",
+    "value": 5,
+    "score": 0.554545
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_pera",
+    "value": 5,
+    "score": 0.567435
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_recru",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_top",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_hospital",
+    "value": 5,
+    "score": 0.566667
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_pm",
+    "value": 5,
+    "score": 0.554545
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_train",
+    "value": 4,
+    "score": 0.547362
+  },
+  {
+    "code1": "w_org",
+    "code2": "w_busan",
+    "value": 5,
+    "score": 0.566667
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_nurse",
+    "value": 8,
+    "score": 0.662654
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_veter",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_medic",
+    "value": 3,
+    "score": 0.350929
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_hospital",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_soci",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_whkig",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_sport",
+    "value": 6,
+    "score": 0.575795
+  },
+  {
+    "code1": "w_ther",
+    "code2": "w_relig",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_house",
+    "value": 7,
+    "score": 0.622384
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_civil",
+    "value": 5,
+    "score": 0.560509
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_faci",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_craft",
+    "value": 7,
+    "score": 0.620414
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_statics",
+    "value": 5,
+    "score": 0.560895
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_stone",
+    "value": 7,
+    "score": 0.622694
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_immo",
+    "value": 7,
+    "score": 0.62254
+  },
+  {
+    "code1": "w_heet",
+    "code2": "w_const",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_edito",
+    "value": 9,
+    "score": 0.734674
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_muse",
+    "value": 2,
+    "score": 0.342857
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_jour",
+    "value": 9,
+    "score": 0.68
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_hist",
+    "value": 4,
+    "score": 0.543296
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_stage",
+    "value": 2,
+    "score": 0.316515
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_publ",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_music",
+    "value": 2,
+    "score": 0.30118
+  },
+  {
+    "code1": "w_tred",
+    "code2": "w_bibl",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_itman",
+    "value": 4,
+    "score": 0.501434
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_maint",
+    "value": 4,
+    "score": 0.505132
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_dba",
+    "value": 5,
+    "score": 0.565067
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_nwde",
+    "value": 9,
+    "score": 0.699305
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_hw",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_sadm",
+    "value": 8,
+    "score": 0.640983
+  },
+  {
+    "code1": "w_nwa",
+    "code2": "w_aadm",
+    "value": 5,
+    "score": 0.564309
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_muse",
+    "value": 5,
+    "score": 0.560854
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_hand",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_desig",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_stage",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_graph",
+    "value": 3,
+    "score": 0.377666
+  },
+  {
+    "code1": "w_phot",
+    "code2": "w_music",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_agri",
+    "value": 8,
+    "score": 0.65265
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_bio",
+    "value": 9,
+    "score": 0.68
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_upstream",
+    "value": 7,
+    "score": 0.600748
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_space",
+    "value": 2,
+    "score": 0.345306
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_qm",
+    "value": 4,
+    "score": 0.502184
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_waste",
+    "value": 6,
+    "score": 0.579452
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_anim",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_envir",
+    "code2": "w_lab",
+    "value": 2,
+    "score": 0.333333
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_admin",
+    "value": 10,
+    "score": 0.835067
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_pera",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_recru",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_busi",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_munic",
+    "value": 6,
+    "score": 0.576229
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_secr",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_offi",
+    "code2": "w_ass",
+    "value": 10,
+    "score": 0.800789
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_veter",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_medic",
+    "value": 3,
+    "score": 0.42
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_hospital",
+    "value": 7,
+    "score": 0.620202
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_soci",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_whkig",
+    "value": 5,
+    "score": 0.550704
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_sport",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_nurse",
+    "code2": "w_relig",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_ebus",
+    "value": 2,
+    "score": 0.3375
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_seng",
+    "value": 9,
+    "score": 0.701434
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_itpm",
+    "value": 3,
+    "score": 0.420016
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_dwh",
+    "value": 2,
+    "score": 0.302962
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_syen",
+    "value": 6,
+    "score": 0.594598
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_swe",
+    "value": 7,
+    "score": 0.621772
+  },
+  {
+    "code1": "w_ar",
+    "code2": "w_itcon",
+    "value": 3,
+    "score": 0.355953
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_comm",
+    "value": 7,
+    "score": 0.604612
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_jour",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_pr",
+    "value": 5,
+    "score": 0.563525
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_hist",
+    "value": 4,
+    "score": 0.501488
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_stage",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_publ",
+    "value": 9,
+    "score": 0.726657
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_music",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_edito",
+    "code2": "w_bibl",
+    "value": 4,
+    "score": 0.534432
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_notar",
+    "value": 5,
+    "score": 0.55231
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_cont",
+    "value": 3,
+    "score": 0.386042
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_rev",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_book",
+    "value": 8,
+    "score": 0.653731
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_judi",
+    "value": 4,
+    "score": 0.542857
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_bank",
+    "value": 3,
+    "score": 0.350279
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_advoc",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_audit",
+    "value": 7,
+    "score": 0.60137
+  },
+  {
+    "code1": "w_tax",
+    "code2": "w_acco",
+    "value": 7,
+    "score": 0.620352
+  },
+  {
+    "code1": "w_purch",
+    "code2": "w_expo",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_purch",
+    "code2": "w_techpur",
+    "value": 10,
+    "score": 0.853456
+  },
+  {
+    "code1": "w_purch",
+    "code2": "w_deli",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_purch",
+    "code2": "w_ware",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_veter",
+    "code2": "w_medic",
+    "value": 2,
+    "score": 0.313883
+  },
+  {
+    "code1": "w_veter",
+    "code2": "w_dent",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_veter",
+    "code2": "w_phar",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_veter",
+    "code2": "w_medte",
+    "value": 2,
+    "score": 0.323133
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_math",
+    "value": 7,
+    "score": 0.6125
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_bio",
+    "value": 8,
+    "score": 0.671429
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_chem",
+    "value": 4,
+    "score": 0.533333
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_rese",
+    "value": 8,
+    "score": 0.629008
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_hist",
+    "value": 4,
+    "score": 0.530405
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_klifo",
+    "value": 5,
+    "score": 0.567855
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_scie",
+    "value": 9,
+    "score": 0.689579
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_phys",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_anim",
+    "value": 3,
+    "score": 0.428937
+  },
+  {
+    "code1": "w_natur",
+    "code2": "w_optic",
+    "value": 4,
+    "score": 0.5375
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_presa",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_rece",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_home",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_sama",
+    "value": 8,
+    "score": 0.651815
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_safo",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_keyacc",
+    "code2": "w_cust",
+    "value": 3,
+    "score": 0.45
+  },
+  {
+    "code1": "w_bestatt",
+    "code2": "w_relig",
+    "value": 1,
+    "score": 0.150537
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_cont",
+    "value": 2,
+    "score": 0.342857
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_inves",
+    "value": 5,
+    "score": 0.561452
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_bank",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_audit",
+    "value": 3,
+    "score": 0.36127
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_insu",
+    "value": 9,
+    "score": 0.71879
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_riskm",
+    "value": 6,
+    "score": 0.586074
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_sectr",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_insum",
+    "code2": "w_acco",
+    "value": 2,
+    "score": 0.302589
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_auto",
+    "value": 3,
+    "score": 0.35
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_space",
+    "value": 2,
+    "score": 0.231818
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_sete",
+    "value": 8,
+    "score": 0.660612
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_energ",
+    "value": 7,
+    "score": 0.605458
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_hw",
+    "value": 6,
+    "score": 0.586262
+  },
+  {
+    "code1": "w_elec",
+    "code2": "w_emb",
+    "value": 4,
+    "score": 0.543176
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_tour",
+    "value": 2,
+    "score": 0.303906
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_hote",
+    "value": 2,
+    "score": 0.300749
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_munic",
+    "value": 9,
+    "score": 0.702313
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_judi",
+    "value": 5,
+    "score": 0.561237
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_soci",
+    "value": 1,
+    "score": 0.125
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_secu",
+    "value": 9,
+    "score": 0.702555
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_food",
+    "value": 2,
+    "score": 0.300972
+  },
+  {
+    "code1": "w_defe",
+    "code2": "w_sport",
+    "value": 1,
+    "score": 0.125
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_pera",
+    "value": 9,
+    "score": 0.719826
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_recru",
+    "value": 8,
+    "score": 0.668324
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_educ",
+    "value": 6,
+    "score": 0.586409
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_whuni",
+    "value": 6,
+    "score": 0.586522
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_whkig",
+    "value": 6,
+    "score": 0.575564
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_train",
+    "value": 8,
+    "score": 0.631226
+  },
+  {
+    "code1": "w_hrdev",
+    "code2": "w_sport",
+    "value": 2,
+    "score": 0.343822
+  },
+  {
+    "code1": "w_medic",
+    "code2": "w_dent",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_medic",
+    "code2": "w_rese",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_medic",
+    "code2": "w_medte",
+    "value": 8,
+    "score": 0.635278
+  },
+  {
+    "code1": "w_medic",
+    "code2": "w_klifo",
+    "value": 4,
+    "score": 0.542857
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_phar",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_bio",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_chem",
+    "value": 2,
+    "score": 0.302444
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_upstream",
+    "value": 5,
+    "score": 0.560719
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_phys",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_waste",
+    "value": 8,
+    "score": 0.672723
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_anim",
+    "value": 9,
+    "score": 0.700787
+  },
+  {
+    "code1": "w_agri",
+    "code2": "w_optic",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_upstream",
+    "value": 6,
+    "score": 0.574982
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_cad",
+    "value": 4,
+    "score": 0.504519
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_space",
+    "value": 4,
+    "score": 0.509125
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_monta",
+    "value": 5,
+    "score": 0.5509
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_food",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_fabr",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_synth",
+    "code2": "w_scie",
+    "value": 6,
+    "score": 0.575787
+  },
+  {
+    "code1": "w_auto",
+    "code2": "w_monta",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_auto",
+    "code2": "w_street",
+    "value": 2,
+    "score": 0.302632
+  },
+  {
+    "code1": "w_auto",
+    "code2": "w_sete",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_auto",
+    "code2": "w_tool",
+    "value": 5,
+    "score": 0.563343
+  },
+  {
+    "code1": "w_auto",
+    "code2": "w_plant",
+    "value": 3,
+    "score": 0.402623
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_rese",
+    "value": 4,
+    "score": 0.501515
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_medte",
+    "value": 10,
+    "score": 0.827207
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_klifo",
+    "value": 5,
+    "score": 0.550535
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_phys",
+    "value": 1,
+    "score": 0.12586
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_lab",
+    "value": 3,
+    "score": 0.385714
+  },
+  {
+    "code1": "w_dent",
+    "code2": "w_optic",
+    "value": 1,
+    "score": 0.200958
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_bio",
+    "value": 4,
+    "score": 0.542857
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_chem",
+    "value": 4,
+    "score": 0.504046
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_rese",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_hist",
+    "value": 4,
+    "score": 0.543579
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_ana",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_scie",
+    "value": 8,
+    "score": 0.633767
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_phys",
+    "value": 8,
+    "score": 0.654006
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_aana",
+    "value": 5,
+    "score": 0.550788
+  },
+  {
+    "code1": "w_math",
+    "code2": "w_optic",
+    "value": 5,
+    "score": 0.565524
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_chem",
+    "value": 4,
+    "score": 0.50129
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_rese",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_medte",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_klifo",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_phys",
+    "value": 2,
+    "score": 0.304796
+  },
+  {
+    "code1": "w_phar",
+    "code2": "w_lab",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_presa",
+    "code2": "w_expo",
+    "value": 5,
+    "score": 0.563999
+  },
+  {
+    "code1": "w_presa",
+    "code2": "w_safo",
+    "value": 7,
+    "score": 0.603529
+  },
+  {
+    "code1": "w_presa",
+    "code2": "w_whole",
+    "value": 6,
+    "score": 0.574249
+  },
+  {
+    "code1": "w_presa",
+    "code2": "w_cust",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_upstream",
+    "value": 4,
+    "score": 0.542857
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_rese",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_hist",
+    "value": 5,
+    "score": 0.561876
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_klifo",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_waste",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_bio",
+    "code2": "w_anim",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_pera",
+    "value": 2,
+    "score": 0.301063
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_recru",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_busi",
+    "value": 10,
+    "score": 0.800645
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_munic",
+    "value": 6,
+    "score": 0.575365
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_secr",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_admin",
+    "code2": "w_ass",
+    "value": 10,
+    "score": 0.82315
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_scie",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_phys",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_waste",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_anim",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_lab",
+    "value": 3,
+    "score": 0.385714
+  },
+  {
+    "code1": "w_chem",
+    "code2": "w_optic",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_civil",
+    "value": 9,
+    "score": 0.703213
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_street",
+    "value": 9,
+    "score": 0.685511
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_craft",
+    "value": 6,
+    "score": 0.596401
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_statics",
+    "value": 9,
+    "score": 0.736472
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_siteman",
+    "value": 8,
+    "score": 0.655379
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_stone",
+    "value": 5,
+    "score": 0.560807
+  },
+  {
+    "code1": "w_archi",
+    "code2": "w_const",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_home",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_sama",
+    "value": 2,
+    "score": 0.300204
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_pr",
+    "value": 1,
+    "score": 0.129377
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_secr",
+    "value": 1,
+    "score": 0.15
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_ass",
+    "value": 1,
+    "score": 0.15
+  },
+  {
+    "code1": "w_rece",
+    "code2": "w_cust",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_pera",
+    "code2": "w_recru",
+    "value": 10,
+    "score": 0.760214
+  },
+  {
+    "code1": "w_pera",
+    "code2": "w_busi",
+    "value": 2,
+    "score": 0.30383
+  },
+  {
+    "code1": "w_pera",
+    "code2": "w_train",
+    "value": 4,
+    "score": 0.546304
+  },
+  {
+    "code1": "w_pera",
+    "code2": "w_secr",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_pera",
+    "code2": "w_ass",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_muse",
+    "code2": "w_hand",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_muse",
+    "code2": "w_desig",
+    "value": 2,
+    "score": 0.300629
+  },
+  {
+    "code1": "w_muse",
+    "code2": "w_stage",
+    "value": 6,
+    "score": 0.575298
+  },
+  {
+    "code1": "w_muse",
+    "code2": "w_graph",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_muse",
+    "code2": "w_music",
+    "value": 6,
+    "score": 0.576844
+  },
+  {
+    "code1": "w_upstream",
+    "code2": "w_space",
+    "value": 7,
+    "score": 0.608207
+  },
+  {
+    "code1": "w_upstream",
+    "code2": "w_scie",
+    "value": 4,
+    "score": 0.534041
+  },
+  {
+    "code1": "w_upstream",
+    "code2": "w_waste",
+    "value": 6,
+    "score": 0.577863
+  },
+  {
+    "code1": "w_upstream",
+    "code2": "w_anim",
+    "value": 5,
+    "score": 0.551386
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_prod",
+    "value": 9,
+    "score": 0.68
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_dbde",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_dwh",
+    "value": 2,
+    "score": 0.304314
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_onlma",
+    "value": 8,
+    "score": 0.650534
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_mark",
+    "value": 1,
+    "score": 0.1
+  },
+  {
+    "code1": "w_ebus",
+    "code2": "w_itcon",
+    "value": 3,
+    "score": 0.4
+  },
+  {
+    "code1": "w_recru",
+    "code2": "w_busi",
+    "value": 2,
+    "score": 0.301702
+  },
+  {
+    "code1": "w_recru",
+    "code2": "w_train",
+    "value": 5,
+    "score": 0.553104
+  },
+  {
+    "code1": "w_recru",
+    "code2": "w_secr",
+    "value": 2,
+    "score": 0.301338
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_sama",
+    "value": 1,
+    "score": 0.181317
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_itpm",
+    "value": 3,
+    "score": 0.377576
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_hospital",
+    "value": 7,
+    "score": 0.611695
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_ana",
+    "value": 4,
+    "score": 0.534327
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_proce",
+    "value": 6,
+    "score": 0.589616
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_pm",
+    "value": 8,
+    "score": 0.652377
+  },
+  {
+    "code1": "w_top",
+    "code2": "w_busan",
+    "value": 8,
+    "score": 0.654343
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_house",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_rev",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_judi",
+    "value": 10,
+    "score": 0.740708
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_advoc",
+    "value": 9,
+    "score": 0.737789
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_immo",
+    "value": 2,
+    "score": 0.305927
+  },
+  {
+    "code1": "w_notar",
+    "code2": "w_busan",
+    "value": 1,
+    "score": 0.125
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_itpm",
+    "value": 9,
+    "score": 0.682033
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_maint",
+    "value": 4,
+    "score": 0.501311
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_nwde",
+    "value": 4,
+    "score": 0.501061
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_hw",
+    "value": 3,
+    "score": 0.500235
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_sadm",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_aadm",
+    "value": 3,
+    "score": 0.500305
+  },
+  {
+    "code1": "w_itman",
+    "code2": "w_itcon",
+    "value": 4,
+    "score": 0.532595
+  },
+  {
+    "code1": "w_tour",
+    "code2": "w_event",
+    "value": 7,
+    "score": 0.621353
+  },
+  {
+    "code1": "w_tour",
+    "code2": "w_hote",
+    "value": 9,
+    "score": 0.7
+  },
+  {
+    "code1": "w_tour",
+    "code2": "w_secu",
+    "value": 2,
+    "score": 0.301453
+  },
+  {
+    "code1": "w_tour",
+    "code2": "w_food",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_expo",
+    "code2": "w_techpur",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_expo",
+    "code2": "w_safo",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_expo",
+    "code2": "w_whole",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_expo",
+    "code2": "w_ware",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_techpur",
+    "code2": "w_deli",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_techpur",
+    "code2": "w_ware",
+    "value": 8,
+    "score": 0.650623
+  },
+  {
+    "code1": "w_home",
+    "code2": "w_sama",
+    "value": 2,
+    "score": 0.303244
+  },
+  {
+    "code1": "w_home",
+    "code2": "w_faci",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_home",
+    "code2": "w_secu",
+    "value": 4,
+    "score": 0.529342
+  },
+  {
+    "code1": "w_home",
+    "code2": "w_cust",
+    "value": 4,
+    "score": 0.513596
+  },
+  {
+    "code1": "w_home",
+    "code2": "w_waste",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_itpm",
+    "value": 6,
+    "score": 0.598186
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_comm",
+    "value": 7,
+    "score": 0.600584
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_prod",
+    "value": 6,
+    "score": 0.596932
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_proce",
+    "value": 7,
+    "score": 0.614548
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_pm",
+    "value": 8,
+    "score": 0.629784
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_onlma",
+    "value": 5,
+    "score": 0.560718
+  },
+  {
+    "code1": "w_event",
+    "code2": "w_mark",
+    "value": 7,
+    "score": 0.601565
+  },
+  {
+    "code1": "w_cad",
+    "code2": "w_desig",
+    "value": 10,
+    "score": 0.748182
+  },
+  {
+    "code1": "w_cad",
+    "code2": "w_graph",
+    "value": 9,
+    "score": 0.706101
+  },
+  {
+    "code1": "w_cad",
+    "code2": "w_plant",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_inves",
+    "value": 2,
+    "score": 0.342857
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_book",
+    "value": 3,
+    "score": 0.421602
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_ana",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_audit",
+    "value": 9,
+    "score": 0.74059
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_insu",
+    "value": 3,
+    "score": 0.4
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_riskm",
+    "value": 8,
+    "score": 0.671429
+  },
+  {
+    "code1": "w_cont",
+    "code2": "w_acco",
+    "value": 3,
+    "score": 0.48
+  },
+  {
+    "code1": "w_sama",
+    "code2": "w_safo",
+    "value": 7,
+    "score": 0.615098
+  },
+  {
+    "code1": "w_sama",
+    "code2": "w_mark",
+    "value": 1,
+    "score": 0.126411
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_dbde",
+    "value": 3,
+    "score": 0.50025
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_syen",
+    "value": 8,
+    "score": 0.658732
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_swe",
+    "value": 10,
+    "score": 0.755892
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_aana",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_aadm",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_emb",
+    "value": 8,
+    "score": 0.624605
+  },
+  {
+    "code1": "w_seng",
+    "code2": "w_itcon",
+    "value": 3,
+    "score": 0.351824
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_whuni",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_hote",
+    "value": 1,
+    "score": 0.125775
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_soci",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_whkig",
+    "value": 9,
+    "score": 0.725628
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_train",
+    "value": 10,
+    "score": 0.775167
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_sport",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_bibl",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_educ",
+    "code2": "w_relig",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_maint",
+    "value": 5,
+    "score": 0.561007
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_faci",
+    "value": 10,
+    "score": 0.755849
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_judi",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_advoc",
+    "value": 2,
+    "score": 0.303903
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_immo",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_house",
+    "code2": "w_qm",
+    "value": 2,
+    "score": 0.3268
+  },
+  {
+    "code1": "w_itpm",
+    "code2": "w_proce",
+    "value": 7,
+    "score": 0.621172
+  },
+  {
+    "code1": "w_itpm",
+    "code2": "w_pm",
+    "value": 9,
+    "score": 0.727262
+  },
+  {
+    "code1": "w_itpm",
+    "code2": "w_swe",
+    "value": 3,
+    "score": 0.404046
+  },
+  {
+    "code1": "w_itpm",
+    "code2": "w_busan",
+    "value": 3,
+    "score": 0.356104
+  },
+  {
+    "code1": "w_itpm",
+    "code2": "w_itcon",
+    "value": 4,
+    "score": 0.530777
+  },
+  {
+    "code1": "w_safo",
+    "code2": "w_whole",
+    "value": 7,
+    "score": 0.603709
+  },
+  {
+    "code1": "w_safo",
+    "code2": "w_cust",
+    "value": 3,
+    "score": 0.42397
+  },
+  {
+    "code1": "w_maint",
+    "code2": "w_faci",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_maint",
+    "code2": "w_dba",
+    "value": 6,
+    "score": 0.580578
+  },
+  {
+    "code1": "w_maint",
+    "code2": "w_sadm",
+    "value": 5,
+    "score": 0.565913
+  },
+  {
+    "code1": "w_maint",
+    "code2": "w_aadm",
+    "value": 8,
+    "score": 0.661396
+  },
+  {
+    "code1": "w_maint",
+    "code2": "w_immo",
+    "value": 5,
+    "score": 0.561136
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_hote",
+    "value": 1,
+    "score": 0.126392
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_soci",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_whkig",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_train",
+    "value": 9,
+    "score": 0.725
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_sport",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_bibl",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_whuni",
+    "code2": "w_relig",
+    "value": 2,
+    "score": 0.300594
+  },
+  {
+    "code1": "w_space",
+    "code2": "w_sete",
+    "value": 1,
+    "score": 0.138969
+  },
+  {
+    "code1": "w_space",
+    "code2": "w_deli",
+    "value": 1,
+    "score": 0.074182
+  },
+  {
+    "code1": "w_space",
+    "code2": "w_energ",
+    "value": 1,
+    "score": 0.135232
+  },
+  {
+    "code1": "w_space",
+    "code2": "w_scie",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_prod",
+    "value": 4,
+    "score": 0.543406
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_jour",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_pr",
+    "value": 8,
+    "score": 0.655551
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_onlma",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_publ",
+    "value": 7,
+    "score": 0.62
+  },
+  {
+    "code1": "w_comm",
+    "code2": "w_mark",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_street",
+    "value": 9,
+    "score": 0.702014
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_craft",
+    "value": 6,
+    "score": 0.579124
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_statics",
+    "value": 10,
+    "score": 0.804137
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_siteman",
+    "value": 9,
+    "score": 0.703814
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_stone",
+    "value": 6,
+    "score": 0.576098
+  },
+  {
+    "code1": "w_civil",
+    "code2": "w_const",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_prod",
+    "code2": "w_pr",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_prod",
+    "code2": "w_onlma",
+    "value": 8,
+    "score": 0.651389
+  },
+  {
+    "code1": "w_prod",
+    "code2": "w_mark",
+    "value": 9,
+    "score": 0.68087
+  },
+  {
+    "code1": "w_prod",
+    "code2": "w_itcon",
+    "value": 3,
+    "score": 0.4
+  },
+  {
+    "code1": "w_hote",
+    "code2": "w_soci",
+    "value": 1,
+    "score": 0.125728
+  },
+  {
+    "code1": "w_hote",
+    "code2": "w_food",
+    "value": 7,
+    "score": 0.601952
+  },
+  {
+    "code1": "w_hote",
+    "code2": "w_relig",
+    "value": 1,
+    "score": 0.126181
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_book",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_bank",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_insu",
+    "value": 8,
+    "score": 0.65124
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_riskm",
+    "value": 9,
+    "score": 0.696459
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_sectr",
+    "value": 9,
+    "score": 0.7
+  },
+  {
+    "code1": "w_inves",
+    "code2": "w_acco",
+    "value": 3,
+    "score": 0.36
+  },
+  {
+    "code1": "w_busi",
+    "code2": "w_munic",
+    "value": 6,
+    "score": 0.575644
+  },
+  {
+    "code1": "w_busi",
+    "code2": "w_secr",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_busi",
+    "code2": "w_ass",
+    "value": 10,
+    "score": 0.801892
+  },
+  {
+    "code1": "w_hand",
+    "code2": "w_stage",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_hand",
+    "code2": "w_graph",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_hand",
+    "code2": "w_music",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_monta",
+    "code2": "w_food",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_monta",
+    "code2": "w_fabr",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_monta",
+    "code2": "w_tool",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_monta",
+    "code2": "w_plant",
+    "value": 7,
+    "score": 0.601844
+  },
+  {
+    "code1": "w_hospital",
+    "code2": "w_proce",
+    "value": 6,
+    "score": 0.588803
+  },
+  {
+    "code1": "w_hospital",
+    "code2": "w_pm",
+    "value": 5,
+    "score": 0.562402
+  },
+  {
+    "code1": "w_hospital",
+    "code2": "w_busan",
+    "value": 4,
+    "score": 0.546297
+  },
+  {
+    "code1": "w_jour",
+    "code2": "w_pr",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_jour",
+    "code2": "w_stage",
+    "value": 3,
+    "score": 0.375
+  },
+  {
+    "code1": "w_jour",
+    "code2": "w_publ",
+    "value": 9,
+    "score": 0.727196
+  },
+  {
+    "code1": "w_jour",
+    "code2": "w_music",
+    "value": 3,
+    "score": 0.376122
+  },
+  {
+    "code1": "w_jour",
+    "code2": "w_bibl",
+    "value": 4,
+    "score": 0.533333
+  },
+  {
+    "code1": "w_munic",
+    "code2": "w_judi",
+    "value": 5,
+    "score": 0.556697
+  },
+  {
+    "code1": "w_munic",
+    "code2": "w_secu",
+    "value": 8,
+    "score": 0.679702
+  },
+  {
+    "code1": "w_munic",
+    "code2": "w_secr",
+    "value": 6,
+    "score": 0.57589
+  },
+  {
+    "code1": "w_munic",
+    "code2": "w_ass",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_faci",
+    "code2": "w_secu",
+    "value": 4,
+    "score": 0.50254
+  },
+  {
+    "code1": "w_faci",
+    "code2": "w_immo",
+    "value": 9,
+    "score": 0.727147
+  },
+  {
+    "code1": "w_faci",
+    "code2": "w_qm",
+    "value": 2,
+    "score": 0.341293
+  },
+  {
+    "code1": "w_faci",
+    "code2": "w_waste",
+    "value": 4,
+    "score": 0.529763
+  },
+  {
+    "code1": "w_desig",
+    "code2": "w_graph",
+    "value": 10,
+    "score": 0.771677
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_book",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_judi",
+    "value": 7,
+    "score": 0.621232
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_advoc",
+    "value": 7,
+    "score": 0.621095
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_audit",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_immo",
+    "value": 2,
+    "score": 0.30106
+  },
+  {
+    "code1": "w_rev",
+    "code2": "w_acco",
+    "value": 5,
+    "score": 0.561103
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_ana",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_dbde",
+    "value": 10,
+    "score": 0.860322
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_dwh",
+    "value": 10,
+    "score": 0.810952
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_nwde",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_sadm",
+    "value": 8,
+    "score": 0.649479
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_aana",
+    "value": 6,
+    "score": 0.581107
+  },
+  {
+    "code1": "w_dba",
+    "code2": "w_aadm",
+    "value": 5,
+    "score": 0.572637
+  },
+  {
+    "code1": "w_book",
+    "code2": "w_bank",
+    "value": 3,
+    "score": 0.376363
+  },
+  {
+    "code1": "w_book",
+    "code2": "w_audit",
+    "value": 8,
+    "score": 0.652909
+  },
+  {
+    "code1": "w_book",
+    "code2": "w_sectr",
+    "value": 2,
+    "score": 0.300986
+  },
+  {
+    "code1": "w_book",
+    "code2": "w_acco",
+    "value": 9,
+    "score": 0.725233
+  },
+  {
+    "code1": "w_rese",
+    "code2": "w_hist",
+    "value": 5,
+    "score": 0.55285
+  },
+  {
+    "code1": "w_rese",
+    "code2": "w_klifo",
+    "value": 9,
+    "score": 0.692176
+  },
+  {
+    "code1": "w_rese",
+    "code2": "w_lab",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_craft",
+    "value": 9,
+    "score": 0.691391
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_statics",
+    "value": 10,
+    "score": 0.741479
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_siteman",
+    "value": 8,
+    "score": 0.651508
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_stone",
+    "value": 8,
+    "score": 0.653584
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_const",
+    "value": 8,
+    "score": 0.651518
+  },
+  {
+    "code1": "w_street",
+    "code2": "w_plant",
+    "value": 4,
+    "score": 0.514492
+  },
+  {
+    "code1": "w_craft",
+    "code2": "w_statics",
+    "value": 7,
+    "score": 0.61878
+  },
+  {
+    "code1": "w_craft",
+    "code2": "w_siteman",
+    "value": 5,
+    "score": 0.564353
+  },
+  {
+    "code1": "w_craft",
+    "code2": "w_stone",
+    "value": 10,
+    "score": 0.801036
+  },
+  {
+    "code1": "w_craft",
+    "code2": "w_const",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_statics",
+    "code2": "w_siteman",
+    "value": 9,
+    "score": 0.704367
+  },
+  {
+    "code1": "w_statics",
+    "code2": "w_stone",
+    "value": 6,
+    "score": 0.57604
+  },
+  {
+    "code1": "w_statics",
+    "code2": "w_const",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_siteman",
+    "code2": "w_stone",
+    "value": 5,
+    "score": 0.571117
+  },
+  {
+    "code1": "w_siteman",
+    "code2": "w_const",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_siteman",
+    "code2": "w_plant",
+    "value": 4,
+    "score": 0.502279
+  },
+  {
+    "code1": "w_judi",
+    "code2": "w_soci",
+    "value": 1,
+    "score": 0.126738
+  },
+  {
+    "code1": "w_judi",
+    "code2": "w_secu",
+    "value": 4,
+    "score": 0.55
+  },
+  {
+    "code1": "w_judi",
+    "code2": "w_advoc",
+    "value": 9,
+    "score": 0.716976
+  },
+  {
+    "code1": "w_judi",
+    "code2": "w_immo",
+    "value": 2,
+    "score": 0.308405
+  },
+  {
+    "code1": "w_pr",
+    "code2": "w_onlma",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_pr",
+    "code2": "w_publ",
+    "value": 6,
+    "score": 0.592657
+  },
+  {
+    "code1": "w_pr",
+    "code2": "w_mark",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_hist",
+    "code2": "w_klifo",
+    "value": 4,
+    "score": 0.545978
+  },
+  {
+    "code1": "w_hist",
+    "code2": "w_publ",
+    "value": 4,
+    "score": 0.501181
+  },
+  {
+    "code1": "w_hist",
+    "code2": "w_bibl",
+    "value": 8,
+    "score": 0.628571
+  },
+  {
+    "code1": "w_soci",
+    "code2": "w_sport",
+    "value": 3,
+    "score": 0.5
+  },
+  {
+    "code1": "w_soci",
+    "code2": "w_relig",
+    "value": 8,
+    "score": 0.651066
+  },
+  {
+    "code1": "w_medte",
+    "code2": "w_klifo",
+    "value": 5,
+    "score": 0.554675
+  },
+  {
+    "code1": "w_medte",
+    "code2": "w_phys",
+    "value": 2,
+    "score": 0.300803
+  },
+  {
+    "code1": "w_medte",
+    "code2": "w_lab",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_medte",
+    "code2": "w_optic",
+    "value": 3,
+    "score": 0.375894
+  },
+  {
+    "code1": "w_stone",
+    "code2": "w_const",
+    "value": 6,
+    "score": 0.585714
+  },
+  {
+    "code1": "w_ana",
+    "code2": "w_audit",
+    "value": 4,
+    "score": 0.5375
+  },
+  {
+    "code1": "w_ana",
+    "code2": "w_dwh",
+    "value": 4,
+    "score": 0.505596
+  },
+  {
+    "code1": "w_ana",
+    "code2": "w_riskm",
+    "value": 5,
+    "score": 0.567979
+  },
+  {
+    "code1": "w_ana",
+    "code2": "w_aana",
+    "value": 7,
+    "score": 0.605914
+  },
+  {
+    "code1": "w_ana",
+    "code2": "w_busan",
+    "value": 7,
+    "score": 0.61226
+  },
+  {
+    "code1": "w_secu",
+    "code2": "w_waste",
+    "value": 4,
+    "score": 0.502865
+  },
+  {
+    "code1": "w_klifo",
+    "code2": "w_lab",
+    "value": 8,
+    "score": 0.628571
+  },
+  {
+    "code1": "w_bank",
+    "code2": "w_insu",
+    "value": 8,
+    "score": 0.657856
+  },
+  {
+    "code1": "w_bank",
+    "code2": "w_riskm",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_bank",
+    "code2": "w_sectr",
+    "value": 9,
+    "score": 0.700904
+  },
+  {
+    "code1": "w_bank",
+    "code2": "w_acco",
+    "value": 3,
+    "score": 0.368615
+  },
+  {
+    "code1": "w_sete",
+    "code2": "w_energ",
+    "value": 8,
+    "score": 0.66576
+  },
+  {
+    "code1": "w_sete",
+    "code2": "w_hw",
+    "value": 7,
+    "score": 0.613062
+  },
+  {
+    "code1": "w_sete",
+    "code2": "w_emb",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_food",
+    "code2": "w_fabr",
+    "value": 7,
+    "score": 0.598333
+  },
+  {
+    "code1": "w_food",
+    "code2": "w_textil",
+    "value": 2,
+    "score": 0.267718
+  },
+  {
+    "code1": "w_advoc",
+    "code2": "w_immo",
+    "value": 2,
+    "score": 0.307473
+  },
+  {
+    "code1": "w_advoc",
+    "code2": "w_sectr",
+    "value": 1,
+    "score": 0.126189
+  },
+  {
+    "code1": "w_dbde",
+    "code2": "w_dwh",
+    "value": 10,
+    "score": 0.813078
+  },
+  {
+    "code1": "w_dbde",
+    "code2": "w_nwde",
+    "value": 3,
+    "score": 0.357999
+  },
+  {
+    "code1": "w_dbde",
+    "code2": "w_swe",
+    "value": 5,
+    "score": 0.551667
+  },
+  {
+    "code1": "w_dbde",
+    "code2": "w_aana",
+    "value": 6,
+    "score": 0.575978
+  },
+  {
+    "code1": "w_dbde",
+    "code2": "w_emb",
+    "value": 4,
+    "score": 0.530823
+  },
+  {
+    "code1": "w_audit",
+    "code2": "w_insu",
+    "value": 3,
+    "score": 0.435713
+  },
+  {
+    "code1": "w_audit",
+    "code2": "w_riskm",
+    "value": 8,
+    "score": 0.628571
+  },
+  {
+    "code1": "w_audit",
+    "code2": "w_acco",
+    "value": 9,
+    "score": 0.726139
+  },
+  {
+    "code1": "w_dwh",
+    "code2": "w_aana",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_dwh",
+    "code2": "w_itcon",
+    "value": 2,
+    "score": 0.301702
+  },
+  {
+    "code1": "w_deli",
+    "code2": "w_whole",
+    "value": 6,
+    "score": 0.576199
+  },
+  {
+    "code1": "w_deli",
+    "code2": "w_secr",
+    "value": 1,
+    "score": 0.126027
+  },
+  {
+    "code1": "w_deli",
+    "code2": "w_ass",
+    "value": 1,
+    "score": 0.126068
+  },
+  {
+    "code1": "w_deli",
+    "code2": "w_ware",
+    "value": 9,
+    "score": 0.7
+  },
+  {
+    "code1": "w_whkig",
+    "code2": "w_train",
+    "value": 9,
+    "score": 0.680528
+  },
+  {
+    "code1": "w_whkig",
+    "code2": "w_sport",
+    "value": 5,
+    "score": 0.56
+  },
+  {
+    "code1": "w_whkig",
+    "code2": "w_bibl",
+    "value": 6,
+    "score": 0.575378
+  },
+  {
+    "code1": "w_whkig",
+    "code2": "w_relig",
+    "value": 5,
+    "score": 0.561951
+  },
+  {
+    "code1": "w_proce",
+    "code2": "w_pm",
+    "value": 6,
+    "score": 0.596683
+  },
+  {
+    "code1": "w_proce",
+    "code2": "w_qm",
+    "value": 8,
+    "score": 0.640872
+  },
+  {
+    "code1": "w_proce",
+    "code2": "w_busan",
+    "value": 5,
+    "score": 0.57156
+  },
+  {
+    "code1": "w_energ",
+    "code2": "w_hw",
+    "value": 9,
+    "score": 0.691034
+  },
+  {
+    "code1": "w_energ",
+    "code2": "w_syen",
+    "value": 2,
+    "score": 0.3466
+  },
+  {
+    "code1": "w_energ",
+    "code2": "w_plant",
+    "value": 2,
+    "score": 0.333191
+  },
+  {
+    "code1": "w_energ",
+    "code2": "w_emb",
+    "value": 6,
+    "score": 0.575704
+  },
+  {
+    "code1": "w_insu",
+    "code2": "w_riskm",
+    "value": 8,
+    "score": 0.65
+  },
+  {
+    "code1": "w_insu",
+    "code2": "w_sectr",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_insu",
+    "code2": "w_acco",
+    "value": 3,
+    "score": 0.381633
+  },
+  {
+    "code1": "w_nwde",
+    "code2": "w_hw",
+    "value": 8,
+    "score": 0.650159
+  },
+  {
+    "code1": "w_nwde",
+    "code2": "w_swe",
+    "value": 3,
+    "score": 0.352635
+  },
+  {
+    "code1": "w_nwde",
+    "code2": "w_sadm",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_nwde",
+    "code2": "w_qm",
+    "value": 2,
+    "score": 0.303153
+  },
+  {
+    "code1": "w_nwde",
+    "code2": "w_emb",
+    "value": 3,
+    "score": 0.406427
+  },
+  {
+    "code1": "w_pm",
+    "code2": "w_riskm",
+    "value": 4,
+    "score": 0.548778
+  },
+  {
+    "code1": "w_pm",
+    "code2": "w_busan",
+    "value": 9,
+    "score": 0.706639
+  },
+  {
+    "code1": "w_hw",
+    "code2": "w_sadm",
+    "value": 6,
+    "score": 0.575
+  },
+  {
+    "code1": "w_hw",
+    "code2": "w_emb",
+    "value": 8,
+    "score": 0.654788
+  },
+  {
+    "code1": "w_train",
+    "code2": "w_bibl",
+    "value": 6,
+    "score": 0.575803
+  },
+  {
+    "code1": "w_secr",
+    "code2": "w_ass",
+    "value": 10,
+    "score": 0.8
+  },
+  {
+    "code1": "w_ass",
+    "code2": "w_ware",
+    "value": 1,
+    "score": 0.126145
+  },
+  {
+    "code1": "w_syen",
+    "code2": "w_swe",
+    "value": 3,
+    "score": 0.36028
+  },
+  {
+    "code1": "w_syen",
+    "code2": "w_sadm",
+    "value": 3,
+    "score": 0.456428
+  },
+  {
+    "code1": "w_syen",
+    "code2": "w_plant",
+    "value": 4,
+    "score": 0.549023
+  },
+  {
+    "code1": "w_fabr",
+    "code2": "w_tool",
+    "value": 2,
+    "score": 0.275
+  },
+  {
+    "code1": "w_fabr",
+    "code2": "w_textil",
+    "value": 1,
+    "score": 0.209483
+  },
+  {
+    "code1": "w_swe",
+    "code2": "w_aana",
+    "value": 4,
+    "score": 0.543084
+  },
+  {
+    "code1": "w_swe",
+    "code2": "w_aadm",
+    "value": 5,
+    "score": 0.560193
+  },
+  {
+    "code1": "w_swe",
+    "code2": "w_emb",
+    "value": 7,
+    "score": 0.619729
+  },
+  {
+    "code1": "w_stage",
+    "code2": "w_music",
+    "value": 10,
+    "score": 0.800294
+  },
+  {
+    "code1": "w_riskm",
+    "code2": "w_sectr",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_scie",
+    "code2": "w_phys",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_scie",
+    "code2": "w_lab",
+    "value": 3,
+    "score": 0.36
+  },
+  {
+    "code1": "w_scie",
+    "code2": "w_optic",
+    "value": 4,
+    "score": 0.542857
+  },
+  {
+    "code1": "w_sadm",
+    "code2": "w_aadm",
+    "value": 6,
+    "score": 0.576403
+  },
+  {
+    "code1": "w_phys",
+    "code2": "w_anim",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_phys",
+    "code2": "w_optic",
+    "value": 7,
+    "score": 0.601182
+  },
+  {
+    "code1": "w_onlma",
+    "code2": "w_mark",
+    "value": 8,
+    "score": 0.669426
+  },
+  {
+    "code1": "w_onlma",
+    "code2": "w_itcon",
+    "value": 2,
+    "score": 0.308373
+  },
+  {
+    "code1": "w_aana",
+    "code2": "w_aadm",
+    "value": 8,
+    "score": 0.663899
+  },
+  {
+    "code1": "w_aana",
+    "code2": "w_emb",
+    "value": 4,
+    "score": 0.550142
+  },
+  {
+    "code1": "w_publ",
+    "code2": "w_bibl",
+    "value": 4,
+    "score": 0.547779
+  },
+  {
+    "code1": "w_publ",
+    "code2": "w_mark",
+    "value": 2,
+    "score": 0.301457
+  },
+  {
+    "code1": "w_aadm",
+    "code2": "w_emb",
+    "value": 6,
+    "score": 0.57512
+  },
+  {
+    "code1": "w_tool",
+    "code2": "w_textil",
+    "value": 3,
+    "score": 0.375617
+  },
+  {
+    "code1": "w_waste",
+    "code2": "w_anim",
+    "value": 7,
+    "score": 0.6
+  },
+  {
+    "code1": "w_sport",
+    "code2": "w_relig",
+    "value": 4,
+    "score": 0.501647
+  },
+  {
+    "code1": "w_anim",
+    "code2": "w_lab",
+    "value": 2,
+    "score": 0.3375
+  },
+  {
+    "code1": "w_anim",
+    "code2": "w_optic",
+    "value": 2,
+    "score": 0.3
+  },
+  {
+    "code1": "w_lab",
+    "code2": "w_optic",
+    "value": 2,
+    "score": 0.342857
+  }
+]
